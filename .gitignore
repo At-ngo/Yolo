@@ -1,0 +1,32 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and Editor settings
+.vscode/
+.idea/
+.DS_Store
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Datasets
+datasets/
+
+# Logs and Outputs
+*.log
+runs/
+experiments/runs/
+
+# PyTorch Model Weights
+*.pt
+*.pth
+*.onnx
+*.weights

@@ -1,5 +1,5 @@
-train: ./datasets/bcd/train/images
-val: ./datasets/bcd/valid/images
+train: datasets/BCD/train/images
+val: datasets/BCD/valid/images
 
 nc: 3
 names: ['WBC', 'RBC', 'Platelets']

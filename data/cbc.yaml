@@ -1,5 +1,6 @@
-train: ./datasets/cbc/Training/Images
-val: ./datasets/cbc/Validation/Images
+train: datasets/CBC/images/train
+val: datasets/CBC/images/val
+test: datasets/CBC/images/test
 
 nc: 3
-names: ['WBC', 'RBC', 'Platelets']
+names: ['RBC', 'WBC', 'Platelets']
